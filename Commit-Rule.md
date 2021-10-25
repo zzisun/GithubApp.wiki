@@ -11,5 +11,5 @@
 - feat: 기능이 완성됐을 때
 
 ```
-feat: upload image 기능
+add : #(이슈번호) ViewController 생성
 ```
